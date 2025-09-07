@@ -6,7 +6,7 @@ public class div {
 
         int x = 10;
         int y = 20;
-        int sum = x + y;
+        int sum = x + y * x;
 
         System.out.println("Sum of " + x + " and " + y + " is: " + sum);
     }
